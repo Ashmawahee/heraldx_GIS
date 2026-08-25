@@ -1,0 +1,219 @@
+:root {
+  --navy: #0a2342;
+  --teal: #0f7a6e;
+  --teal-bright: #1ba098;
+  --navy-mid: #2e4057;
+  --grey: #e5e5e5;
+  --offwhite: #f9f9f9;
+  --solar: #f5a623;
+  --sky: #4ba3c3;
+  --aqua: #045d75;
+  --lime: #c8ff4a;
+  --lime-soft: rgba(27, 160, 152, 0.18);
+  --text: #f3f5f4;
+  --muted: rgba(243, 245, 244, 0.68);
+  --faint: rgba(243, 245, 244, 0.42);
+  --glass: rgba(10, 35, 66, 0.72);
+  --glass-strong: rgba(10, 35, 66, 0.92);
+  --border: rgba(229, 229, 229, 0.16);
+  --shadow: 0 18px 50px rgba(0, 0, 0, 0.38);
+  --radius: 18px;
+  --font: "Manrope", "Segoe UI", Arial, sans-serif;
+  --display: "Sora", "Manrope", "Segoe UI", sans-serif;
+  color: var(--text);
+  background: var(--navy);
+  font-family: var(--font);
+  line-height: 1.45;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+button,
+select,
+input {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+strong.display,
+.navbar-title,
+.brand-copy strong {
+  font-family: var(--display);
+}
+
+.leaflet-container {
+  background: #101214;
+  font-family: var(--font);
+}
+
+.leaflet-popup-pane {
+  z-index: 1000;
+}
+
+.leaflet-popup.hx-leaflet-popup .leaflet-popup-content-wrapper,
+.leaflet-popup.hx-leaflet-popup .leaflet-popup-tip,
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #ffffff !important;
+  color: #0a2342 !important;
+  border: 1px solid rgba(10, 35, 66, 0.18);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 14px;
+}
+
+.leaflet-popup-content {
+  margin: 12px 14px;
+  min-width: 160px;
+  color: #0a2342 !important;
+}
+
+.leaflet-container a.leaflet-popup-close-button {
+  color: #0a2342 !important;
+  top: 8px;
+  right: 8px;
+  font-size: 18px !important;
+  font-weight: 700;
+}
+
+.leaflet-container a.leaflet-popup-close-button:hover {
+  color: #0f7a6e !important;
+}
+
+.leaflet-interactive {
+  cursor: pointer;
+}
+
+.area-pin {
+  background: transparent !important;
+  border: 0 !important;
+}
+
+.area-pin-mark {
+  display: grid;
+  place-items: center;
+  line-height: 0;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.45));
+}
+
+.area-pin-mark svg {
+  display: block;
+}
+
+.hx-popup {
+  color: #0a2342 !important;
+  font-family: var(--font);
+  min-width: 170px;
+}
+
+.hx-popup-title {
+  display: block;
+  margin-bottom: 8px;
+  font-family: var(--display);
+  font-size: 14px;
+  font-weight: 700;
+  color: #0a2342 !important;
+}
+
+.hx-popup-row {
+  font-size: 12px;
+  line-height: 1.55;
+  margin: 4px 0;
+  color: #1a1a1a !important;
+}
+
+.hx-popup-row b {
+  color: #045d75 !important;
+  font-weight: 700;
+  margin-right: 4px;
+}
+
+.streetview-link {
+  display: inline-block;
+  margin-top: 8px;
+  color: var(--teal-bright);
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.leaflet-control-zoom {
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.leaflet-control-zoom a {
+  width: 34px !important;
+  height: 34px !important;
+  line-height: 34px !important;
+  background: var(--glass) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
+  backdrop-filter: blur(22px) saturate(1.35);
+  -webkit-backdrop-filter: blur(22px) saturate(1.35);
+  box-shadow: var(--shadow);
+}
+
+.leaflet-control-zoom a:hover {
+  background: rgba(15, 122, 110, 0.28) !important;
+  color: var(--teal-bright) !important;
+}
+
+.leaflet-bar a:first-child {
+  border-top-left-radius: 12px !important;
+  border-top-right-radius: 12px !important;
+}
+
+.leaflet-bar a:last-child {
+  border-bottom-left-radius: 12px !important;
+  border-bottom-right-radius: 12px !important;
+}
+
+.leaflet-control-attribution {
+  position: absolute !important;
+  left: 12px !important;
+  right: auto !important;
+  bottom: 6px !important;
+  top: auto !important;
+  background: var(--glass) !important;
+  color: var(--faint) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 8px !important;
+  padding: 2px 8px !important;
+  font-size: 10px !important;
+  line-height: 1.35 !important;
+  backdrop-filter: blur(22px) saturate(1.35);
+  -webkit-backdrop-filter: blur(22px) saturate(1.35);
+  box-shadow: var(--shadow);
+  z-index: 450;
+}
+
+.leaflet-control-attribution a {
+  color: var(--muted) !important;
+}
+
+.app-shell.sidebar-open .leaflet-control-attribution {
+  left: 272px !important;
+}
+
+.leaflet-bottom.leaflet-right {
+  display: none;
+}
